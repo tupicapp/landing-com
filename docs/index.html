@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tupic — Live every moment</title>
-  <meta name="description" content="Live every moment. Live it. Own it with Tupic.">
+  <meta name="description" content="Tupic is one account for your photos, videos and live streams. Keep your media in one place, and publish it or go live on the YouTube, Facebook, Instagram and TikTok accounts you connect.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="/assets/main-DLdIo1ZJ.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/main-BLj69q67.css">
+  <script type="module" crossorigin src="/assets/main-DPGKzAl6.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DUJF_0Nt.css">
 </head>
-<body class="home-page h-screen overflow-hidden antialiased">
+<body class="home-page antialiased">
 
   <!-- Subtle radial glow -->
   <div class="glow fixed top-[30%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] pointer-events-none"></div>
 
-  <div class="h-full flex flex-col items-center justify-center relative">
+  <div class="min-h-screen flex flex-col items-center justify-center relative px-6 pt-20 pb-36 max-[480px]:pb-44">
 
     <!-- Top bar -->
     <div class="absolute top-6 right-8 max-[480px]:top-4 max-[480px]:right-5 fade-3">
@@ -25,30 +25,86 @@
     </div>
 
     <!-- Center content -->
-    <div class="flex flex-col items-center">
-      <div class="font-display text-[clamp(3.5rem,8vw,5.5rem)] font-extrabold tracking-[-3px] text-[var(--fg)] mb-7 fade-0 max-[480px]:tracking-[-2px]">
+    <div class="flex flex-col items-center text-center">
+      <h1 aria-label="Tupic" class="font-display text-[clamp(3.5rem,8vw,5.5rem)] font-extrabold tracking-[-3px] text-[var(--fg)] mb-7 fade-0 max-[480px]:tracking-[-2px]">
         tupic<span class="text-[var(--accent)]">.</span>
-      </div>
+      </h1>
       <div class="font-display text-[clamp(1.1rem,2.5vw,1.5rem)] font-normal text-[var(--fg)] tracking-[0.5px] mb-2 fade-1 max-[480px]:text-[1.05rem]">
         Live every moment
       </div>
       <div class="text-[clamp(0.8rem,1.3vw,0.95rem)] font-light text-[var(--fg-muted)] tracking-[1px] lowercase fade-2">
         Catch it, Own it.
       </div>
+      <p class="mt-8 max-w-[34rem] text-[0.95rem] leading-relaxed text-[var(--fg-soft)] fade-2">
+        Tupic is one account for your photos, videos and live streams. Keep your media in one place, and publish it or
+        go live on the YouTube, Facebook, Instagram and TikTok accounts you connect.
+      </p>
+      <a href="#about" class="footer-link mt-5 fade-3">What is Tupic?</a>
     </div>
 
     <!-- Footer -->
-    <div class="footer-links absolute bottom-8 flex gap-6 fade-4 max-[480px]:bottom-6 max-[480px]:gap-x-5 max-[480px]:gap-y-3 max-[480px]:flex-wrap max-[480px]:justify-center max-[480px]:max-w-[320px]">
-      <a href="https://chain.tupic.com" target="_blank" class="footer-link">Chain</a>
-      <a href="https://insights.tupic.com" target="_blank" class="footer-link">Insights</a>
-      <a href="https://moment.tupic.com" target="_blank" class="footer-link">Moment</a>
-      <a href="https://games.tupic.com" target="_blank" class="footer-link">Games</a>
-      <a href="https://live.tupic.com" class="footer-link">Live</a>
-      <a href="https://finance.tupic.com" target="_blank" class="footer-link">Finance</a>
-      <a href="https://tupic.org" target="_blank" class="footer-link">ORG</a>
+    <div class="absolute bottom-8 flex flex-col items-center gap-3 fade-4 max-[480px]:bottom-6">
+      <div class="footer-links flex gap-6 max-[480px]:gap-x-5 max-[480px]:gap-y-3 max-[480px]:flex-wrap max-[480px]:justify-center max-[480px]:max-w-[320px]">
+        <a href="https://chain.tupic.com" target="_blank" class="footer-link">Chain</a>
+        <a href="https://insights.tupic.com" target="_blank" class="footer-link">Insights</a>
+        <a href="https://moment.tupic.com" target="_blank" class="footer-link">Moment</a>
+        <a href="https://games.tupic.com" target="_blank" class="footer-link">Games</a>
+        <a href="https://live.tupic.com" class="footer-link">Live</a>
+        <a href="https://finance.tupic.com" target="_blank" class="footer-link">Finance</a>
+        <a href="https://tupic.org" target="_blank" class="footer-link">ORG</a>
+      </div>
+      <div class="flex gap-6">
+        <a href="/privacy/" class="footer-link">Privacy Policy</a>
+        <a href="/terms/" class="footer-link">Terms of Service</a>
+      </div>
     </div>
 
   </div>
+
+  <!-- About: what Tupic is and does -->
+  <section id="about" class="relative mx-auto max-w-[56rem] px-6 pt-16 pb-16">
+    <h2 class="font-display text-[clamp(1.6rem,3.5vw,2.2rem)] font-semibold text-[var(--fg)] mb-4">What is Tupic?</h2>
+    <p class="max-w-[44rem] text-[1rem] leading-relaxed text-[var(--fg-soft)] mb-10">
+      Tupic is a platform for people who make photos, videos and live streams. One Tupic account opens every Tupic
+      service, such as Tupic Assets for your media and Tupic Live for streaming.
+    </p>
+    <div class="grid gap-5 sm:grid-cols-2">
+      <div class="rounded-2xl border border-[var(--btn-border)] bg-[var(--btn-bg)] p-6">
+        <h3 class="font-display text-lg font-semibold text-[var(--fg)] mb-2">Keep your media in one place</h3>
+        <p class="text-[0.95rem] leading-relaxed text-[var(--fg-soft)]">
+          Upload images, videos, audio and text to Tupic Assets and keep them organized in one place.
+        </p>
+      </div>
+      <div class="rounded-2xl border border-[var(--btn-border)] bg-[var(--btn-bg)] p-6">
+        <h3 class="font-display text-lg font-semibold text-[var(--fg)] mb-2">Publish to your accounts</h3>
+        <p class="text-[0.95rem] leading-relaxed text-[var(--fg-soft)]">
+          Connect your YouTube channel, Facebook Pages, Instagram professional account or TikTok account, and publish
+          an image or a video there in one step. Tupic publishes only what you choose, when you choose it.
+        </p>
+      </div>
+      <div class="rounded-2xl border border-[var(--btn-border)] bg-[var(--btn-bg)] p-6">
+        <h3 class="font-display text-lg font-semibold text-[var(--fg)] mb-2">Go live on many platforms at once</h3>
+        <p class="text-[0.95rem] leading-relaxed text-[var(--fg-soft)]">
+          Stream with Tupic Live and send the same broadcast to your YouTube channel, your Facebook Page and other
+          destinations at the same time.
+        </p>
+      </div>
+      <div class="rounded-2xl border border-[var(--btn-border)] bg-[var(--btn-bg)] p-6">
+        <h3 class="font-display text-lg font-semibold text-[var(--fg)] mb-2">You stay in control</h3>
+        <p class="text-[0.95rem] leading-relaxed text-[var(--fg-soft)]">
+          Tupic uses a connected account only to publish or stream when you ask, and you can disconnect it at any
+          time. Read <a href="/privacy/#connected-accounts" class="underline">how Tupic handles connected accounts</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="relative mx-auto max-w-[56rem] px-6 pb-10 flex flex-wrap gap-x-6 gap-y-2 text-[0.8rem] text-[var(--fg-muted)]">
+    <span>© 2026 Tupic</span>
+    <a href="/privacy/" class="footer-link">Privacy Policy</a>
+    <a href="/terms/" class="footer-link">Terms of Service</a>
+    <a href="mailto:support@tupic.com" class="footer-link">support@tupic.com</a>
+  </footer>
 
 </body>
 </html>
