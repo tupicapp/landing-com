@@ -9,27 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
-  <script type="module">
-    import '../main.js'
-    import { termsOfServiceHtml } from '../content/terms-of-service.js'
-
-    const termsRoot = document.getElementById('terms-content')
-    const sectionsRoot = document.getElementById('terms-sections')
-    if (termsRoot) {
-      termsRoot.innerHTML = termsOfServiceHtml
-
-      const headings = [...termsRoot.querySelectorAll('h2')]
-      headings.forEach((heading, index) => {
-        heading.id = `section-${index + 1}`
-      })
-
-      if (sectionsRoot) {
-        sectionsRoot.innerHTML = headings
-          .map((heading) => `<a href="#${heading.id}">${heading.textContent}</a>`)
-          .join('')
-      }
-    }
-  </script>
+  <script type="module" src="../main.js"></script>
 </head>
 <body class="terms-page antialiased">
   <div class="page-shell">
@@ -71,7 +51,7 @@
           </div>
           <div>
             <h2 class="text-xl mb-3">Jump to section</h2>
-            <nav class="terms-sections" id="terms-sections" aria-label="Terms sections"></nav>
+            <nav class="terms-sections" id="terms-sections" aria-label="Terms sections"><!--legal:sections--></nav>
           </div>
           <div>
             <h2 class="text-xl mb-3">Questions</h2>
@@ -83,7 +63,7 @@
         </aside>
       </section>
 
-      <section class="terms-card terms-copy fade-3" id="terms-content" aria-label="Terms of Service"></section>
+      <section class="terms-card terms-copy fade-3" id="terms-content" aria-label="Terms of Service"><!--legal:content--></section>
 
       <footer class="terms-footer fade-4">
         <span>© TUPIC. Legal copy preserved from the source document.</span>
