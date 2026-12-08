@@ -1,4 +1,4 @@
-import"./main-DLdIo1ZJ.js";const o=`
+import"./main-ChyXa7V5.js";const s=`
 <h2>1. Introduction</h2>
 
 <p>This Privacy Policy explains how TUPIC collects, uses, stores, protects, shares, transfers, retains, and otherwise processes personal data when you access, register for, browse, download, use, connect to, integrate with, participate in, or otherwise interact with any part of the TUPIC ecosystem.</p>
@@ -344,13 +344,67 @@ import"./main-DLdIo1ZJ.js";const o=`
 
 <p>The privacy practices of those third parties are not controlled by TUPIC and are governed by their own terms and privacy notices. TUPIC is not responsible for the privacy practices, security, availability, content, conduct, or data handling of third-party services that it does not control.</p>
 
-<h2>26. Complaints and Supervisory Authorities</h2>
+<h2 id="connected-accounts">26. Connected Accounts: YouTube, Facebook, Instagram, and TikTok</h2>
+
+<p>Some Services let you connect a YouTube channel, Facebook Pages, an Instagram professional account, or a TikTok account, so that TUPIC can publish content you choose there, or stream a live broadcast you start there. Connecting an account is optional. You choose each account, each piece of content, and each broadcast. This section explains what TUPIC accesses and how it uses that data. Where it is more specific than the rest of this Privacy Policy, this section prevails for that data.</p>
+
+<h3>26.1 What We Access</h3>
+<ul>
+<li><strong>YouTube (Google):</strong> TUPIC uses the YouTube API Services. With your permission, TUPIC reads your channel’s ID and name, uploads the videos you choose to your channel, and creates and manages live broadcasts on your channel for the streams you start in TUPIC Live. For TUPIC Live, TUPIC also reads the name and email address of the Google account you connect.</li>
+<li><strong>Facebook:</strong> TUPIC reads your Facebook user ID and name and the Pages you manage (their IDs and names). It publishes the videos, photos, and posts you choose to the Page you pick, and, in TUPIC Live, streams the broadcasts you start to that Page.</li>
+<li><strong>Instagram:</strong> through Facebook Login, TUPIC reads the ID and username of the Instagram professional account linked to your Page, and publishes the photos and videos you choose to that account.</li>
+<li><strong>TikTok:</strong> TUPIC reads your TikTok account ID and display name, and uploads and publishes the videos you choose to your account, with the settings you select.</li>
+</ul>
+<p>TUPIC does not read your other videos, posts, comments, messages, subscribers, followers, or analytics on these platforms, apart from the live broadcasts TUPIC creates for you.</p>
+
+<h3>26.2 What We Store</h3>
+<ul>
+<li>the account, channel, Page, and Instagram account IDs and names listed above, and, for TUPIC Live, the email address of a connected Google account;</li>
+<li>the permissions you granted, and the access and refresh tokens that the platform issued. Tokens are encrypted at rest, are never shown to you or anyone else, and are never written to logs; and</li>
+<li>for each post: the content you chose, the title and description you entered, its status, and the post ID and link that the platform returns.</li>
+</ul>
+
+<h3>26.3 How We Use and Share It</h3>
+<ul>
+<li>TUPIC uses this data only to show which accounts you have connected, to let you choose where to publish or stream, to publish or stream when you ask, and to show you the result. TUPIC never posts, comments, or streams on your behalf without your action.</li>
+<li>TUPIC sends your content, its title and description, and your live stream only to the platform you chose. TUPIC does not sell this data, does not use it for advertising, and does not use it to train AI models. TUPIC shares it only with the service providers that host and operate TUPIC, under the safeguards in this Privacy Policy, or where the law requires.</li>
+<li>TUPIC’s use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+</ul>
+
+<h3>26.4 Disconnecting and Revoking Access</h3>
+<p>You can disconnect an account at any time on the Connected accounts page of your TUPIC account, or by removing the destination in TUPIC Live. When you disconnect, TUPIC deletes the stored tokens and account details, and revokes its access at the platform where the platform supports it.</p>
+<p>You can also revoke TUPIC’s access directly at the platform:</p>
+<ul>
+<li><strong>Google and YouTube:</strong> the Google security settings page at <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener">https://security.google.com/settings/security/permissions</a>;</li>
+<li><strong>Facebook and Instagram:</strong> Facebook Settings, Business integrations, at <a href="https://www.facebook.com/settings?tab=business_tools" target="_blank" rel="noopener">https://www.facebook.com/settings?tab=business_tools</a>; and</li>
+<li><strong>TikTok:</strong> in the TikTok app, under Settings and privacy, in the permissions for apps and services.</li>
+</ul>
+<p>When access is revoked at the platform, TUPIC stops using the connection and deletes its stored tokens and account details within seven (7) days.</p>
+
+<h3>26.5 Deleting This Data</h3>
+<ul>
+<li>Disconnecting an account deletes the data in section 26.2 for that account, except the records of your past posts, which stay in your TUPIC content history until you delete the content or your TUPIC account.</li>
+<li>When your TUPIC account is permanently deleted, TUPIC disconnects every connected account and deletes this data.</li>
+<li>To ask TUPIC to delete this data without using these tools, email <a href="mailto:support@tupic.com">support@tupic.com</a> from the email address on your TUPIC account. TUPIC deletes the data within seven (7) days of verifying the request.</li>
+<li>Content that TUPIC has already published stays on the platform under your account. You can delete it there.</li>
+</ul>
+
+<h3>26.6 Platform Terms and Privacy Policies</h3>
+<p>Your use of each platform is governed by that platform’s own terms and privacy policy:</p>
+<ul>
+<li>Google: <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>; YouTube: <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a>;</li>
+<li>Facebook and Instagram: <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta Privacy Policy</a>; and</li>
+<li>TikTok: <a href="https://www.tiktok.com/legal/privacy-policy" target="_blank" rel="noopener">TikTok Privacy Policy</a>.</li>
+</ul>
+<p>Questions or complaints about how TUPIC handles data from connected accounts can be sent to the contacts in the Contact Us section below.</p>
+
+<h2>27. Complaints and Supervisory Authorities</h2>
 
 <p>If you have a concern or complaint about how TUPIC processes your personal data, we encourage you to contact TUPIC first so that we can try to resolve the matter.</p>
 
 <p>You may also have the right to lodge a complaint with a competent data protection authority, including the UAE Data Office or any other authority with jurisdiction over your personal data. If a TUPIC entity or Service operates within a special economic zone or financial free zone, such as the Dubai International Financial Centre or Abu Dhabi Global Market, a separate data protection authority may apply.</p>
 
-<h2>27. Changes to This Privacy Policy</h2>
+<h2>28. Changes to This Privacy Policy</h2>
 
 <p>TUPIC may update this Privacy Policy from time to time to reflect changes in the Services, technology, business operations, legal requirements, regulatory expectations, or data processing practices.</p>
 
@@ -358,9 +412,9 @@ import"./main-DLdIo1ZJ.js";const o=`
 
 <p>Your continued use of TUPIC after the updated Privacy Policy becomes effective means you acknowledge the updated Privacy Policy. If you do not agree with the updated Privacy Policy, you must stop using the affected Services.</p>
 
-<h2>28. Contact Us</h2>
+<h2>29. Contact Us</h2>
 
 <p>If you have questions, concerns, complaints, or privacy requests, please contact:</p>
 <p><a href="mailto:support@tupic.com">support@tupic.com</a><br />
 <a href="mailto:legal@tupic.com">legal@tupic.com</a></p>
-`.trim(),t=document.getElementById("privacy-content"),i=document.getElementById("privacy-sections");if(t){t.innerHTML=o;const a=[...t.querySelectorAll("h2")];a.forEach((e,r)=>{e.id=`privacy-section-${r+1}`}),i&&(i.innerHTML=a.map(e=>`<a href="#${e.id}">${e.textContent}</a>`).join(""))}
+`.trim(),t=document.getElementById("privacy-content"),i=document.getElementById("privacy-sections");if(t){t.innerHTML=s;const a=[...t.querySelectorAll("h2")];a.forEach((e,o)=>{e.id||=`privacy-section-${o+1}`}),i&&(i.innerHTML=a.map(e=>`<a href="#${e.id}">${e.textContent}</a>`).join("")),(location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1))))?.scrollIntoView()}

@@ -20,7 +20,7 @@
 
       const headings = [...contentRoot.querySelectorAll('h2')]
       headings.forEach((heading, index) => {
-        heading.id = `privacy-section-${index + 1}`
+        heading.id ||= `privacy-section-${index + 1}`
       })
 
       if (sectionsRoot) {
@@ -28,6 +28,10 @@
           .map((heading) => `<a href="#${heading.id}">${heading.textContent}</a>`)
           .join('')
       }
+
+      // The sections are rendered after load, so the browser could not scroll to a linked one itself.
+      const linked = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)))
+      linked?.scrollIntoView()
     }
   </script>
 </head>
@@ -54,8 +58,8 @@
           </p>
           <div class="terms-meta">
             <span>Readable draft</span>
-            <span>28 sections</span>
-            <span>Updated May 2026</span>
+            <span>29 sections</span>
+            <span>Updated December 2026</span>
           </div>
           <div class="terms-pills">
             <span>Scope: TUPIC ecosystem</span>

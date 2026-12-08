@@ -1,4 +1,4 @@
-import"./main-DLdIo1ZJ.js";const o=`
+import"./main-ChyXa7V5.js";const o=`
 <h2>1. Introduction</h2>
 
 <p>These Terms and Conditions (the “Terms”) govern access to and use of the TUPIC ecosystem, including the TUPIC website, platform, applications, products, content, tools, technologies, and related services made available by Mirrage Image It Solutions.</p>
@@ -163,6 +163,13 @@ import"./main-DLdIo1ZJ.js";const o=`
 <p>The Services may contain links to, integrations with, or dependencies on third-party websites, services, software, payment providers, identity verification tools, blockchain networks, app stores, cloud providers, or other technologies.</p>
 
 <p>TUPIC does not control and is not responsible for third-party products or services, and your use of them may be subject to separate terms and privacy policies.</p>
+
+<p><strong>Connected accounts.</strong> Some Services let you connect a YouTube channel, Facebook Pages, an Instagram professional account, or a TikTok account, so that TUPIC can publish content or stream live broadcasts there at your request. You may only connect accounts that you own or are authorized to manage. How TUPIC handles data from connected accounts is described in the <a href="/privacy#connected-accounts">Connected Accounts section of the Privacy Policy</a>. By connecting an account, you also agree to that platform’s terms:</p>
+<ul>
+<li><strong>YouTube:</strong> TUPIC uses the YouTube API Services. By using the Services that connect to YouTube, you agree to be bound by the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a>;</li>
+<li><strong>Facebook and Instagram:</strong> the <a href="https://www.facebook.com/terms.php" target="_blank" rel="noopener">Meta Terms of Service</a> and the <a href="https://help.instagram.com/581066165581870" target="_blank" rel="noopener">Instagram Terms of Use</a>; and</li>
+<li><strong>TikTok:</strong> the <a href="https://www.tiktok.com/legal/terms-of-service" target="_blank" rel="noopener">TikTok Terms of Service</a>.</li>
+</ul>
 
 <h2>15. Compliance with Laws</h2>
 
