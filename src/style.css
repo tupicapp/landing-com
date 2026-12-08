@@ -1,5 +1,6 @@
 @import "@tupicapp/web-ui-components/tokens.css";
-@import "@tupicapp/web-ui-components/reset.css";
+/* In the base layer, so Tailwind's margin and padding utilities override its `* { margin: 0; padding: 0 }`. */
+@import "@tupicapp/web-ui-components/reset.css" layer(base);
 @import "tailwindcss";
 
 @theme {
