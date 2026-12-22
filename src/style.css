@@ -14,7 +14,6 @@
   --fg: #e8eaed;
   --fg-soft: #9aa0a6;
   --fg-muted: #5f6368;
-  --accent: #818cf8;
   --glow-color: rgba(129, 140, 248, 0.04);
   --btn-bg: rgba(255, 255, 255, 0.03);
   --btn-hover-bg: rgba(255, 255, 255, 0.07);
@@ -27,7 +26,6 @@
     --fg: #0f0f1a;
     --fg-soft: #4b5563;
     --fg-muted: #9ca3af;
-    --accent: #6366f1;
     --glow-color: rgba(99, 102, 241, 0.07);
     --btn-bg: #ffffff;
     --btn-hover-bg: #f3f4f6;
@@ -203,10 +201,6 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-}
-
-.brand-icon {
-  border-radius: 22%;
 }
 
 .brand-lockup {
