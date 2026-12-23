@@ -4,111 +4,129 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tupic — Live every moment</title>
-  <meta name="description" content="Tupic is one account for your photos, videos and live streams. Keep your media in one place, and publish it or go live on the YouTube, Facebook, Instagram and TikTok accounts you connect.">
+  <meta name="description" content="Tupic is a family of services for capturing real moments: take a photo, go live, keep a record of what is yours, and make something new from it. One account opens them all.">
   <link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./main.js"></script>
 </head>
-<body class="home-page antialiased">
+<body class="site-page antialiased">
+  <!--site:header-->
 
-  <!-- Subtle radial glow -->
-  <div class="glow fixed top-[30%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] pointer-events-none"></div>
-
-  <div class="min-h-screen flex flex-col items-center justify-center relative px-6 pt-20 pb-36 max-[480px]:pb-44">
-
-    <!-- Top bar -->
-    <div class="absolute top-6 right-8 max-[480px]:top-4 max-[480px]:right-5 fade-3">
-      <a id="step-in" href="#" class="toplink font-display text-sm font-medium text-[var(--fg)] no-underline tracking-wide px-[1.1rem] py-[0.45rem] rounded-full">
-        Step In
-      </a>
-    </div>
-
-    <!-- Center content -->
-    <div class="flex flex-col items-center text-center">
-      <img src="/tupic-icon.png?v=2" alt="Tupic icon" width="80" height="80" class="w-20 h-20 mb-6 fade-0">
-      <h1 aria-label="Tupic" class="font-display text-[clamp(3.5rem,8vw,5.5rem)] font-extrabold leading-[0.92] tracking-[-0.08em] text-[var(--text-primary)] mb-7 fade-0 max-[480px]:tracking-[-0.05em]">
-        tupic<span class="text-[var(--accent)]">.</span>
-      </h1>
-      <div class="font-display text-[clamp(1.1rem,2.5vw,1.5rem)] font-normal text-[var(--fg)] tracking-[0.5px] mb-2 fade-1 max-[480px]:text-[1.05rem]">
-        Live every moment
-      </div>
-      <div class="text-[clamp(0.8rem,1.3vw,0.95rem)] font-light text-[var(--fg-muted)] tracking-[1px] lowercase fade-2">
-        Catch it, Own it.
-      </div>
-      <p class="mt-8 max-w-[34rem] text-[0.95rem] leading-relaxed text-[var(--fg-soft)] fade-2">
-        Tupic is one account for your photos, videos and live streams. Keep your media in one place, and publish it or
-        go live on the YouTube, Facebook, Instagram and TikTok accounts you connect.
-      </p>
-      <a href="#about" class="footer-link mt-5 fade-3">What is Tupic?</a>
-    </div>
-
-    <!-- Footer -->
-    <div class="absolute bottom-8 flex flex-col items-center gap-3 fade-4 max-[480px]:bottom-6">
-      <div class="footer-links flex gap-6 max-[480px]:gap-x-5 max-[480px]:gap-y-3 max-[480px]:flex-wrap max-[480px]:justify-center max-[480px]:max-w-[320px]">
-        <a href="https://chain.tupic.com" target="_blank" class="footer-link">Chain</a>
-        <a href="https://insights.tupic.com" target="_blank" class="footer-link">Insights</a>
-        <a href="https://moment.tupic.com" target="_blank" class="footer-link">Moment</a>
-        <a href="https://games.tupic.com" target="_blank" class="footer-link">Games</a>
-        <a href="https://live.tupic.com" class="footer-link">Live</a>
-        <a href="https://finance.tupic.com" target="_blank" class="footer-link">Finance</a>
-        <a href="https://tupic.org" target="_blank" class="footer-link">ORG</a>
-      </div>
-      <div class="flex gap-6">
-        <a href="/privacy/" class="footer-link">Privacy Policy</a>
-        <a href="/terms/" class="footer-link">Terms of Service</a>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- About: what Tupic is and does -->
-  <section id="about" class="relative mx-auto max-w-[56rem] px-6 pt-16 pb-16">
-    <h2 class="font-display text-[clamp(1.6rem,3.5vw,2.2rem)] font-semibold text-[var(--fg)] mb-4">What is Tupic?</h2>
-    <p class="max-w-[44rem] text-[1rem] leading-relaxed text-[var(--fg-soft)] mb-10">
-      Tupic is a platform for people who make photos, videos and live streams. One Tupic account opens every Tupic
-      service, such as Tupic Assets for your media and Tupic Live for streaming.
-    </p>
-    <div class="grid gap-5 sm:grid-cols-2">
-      <div class="rounded-2xl border border-[var(--btn-border)] bg-[var(--btn-bg)] p-6">
-        <h3 class="font-display text-lg font-semibold text-[var(--fg)] mb-2">Keep your media in one place</h3>
-        <p class="text-[0.95rem] leading-relaxed text-[var(--fg-soft)]">
-          Upload images, videos, audio and text to Tupic Assets and keep them organized in one place.
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Live every moment</p>
+        <h1>Capture real life, and keep it yours</h1>
+        <p class="lead">
+          Tupic is a family of services for the moments you live. Take a photo, go live, keep a record of what is
+          yours, and make something new from it. One account opens them all.
         </p>
+        <div class="actions">
+          <a href="/products/" class="button">See the services</a>
+          <a href="/about/" class="button button-quiet">Why we built Tupic</a>
+        </div>
       </div>
-      <div class="rounded-2xl border border-[var(--btn-border)] bg-[var(--btn-bg)] p-6">
-        <h3 class="font-display text-lg font-semibold text-[var(--fg)] mb-2">Publish to your accounts</h3>
-        <p class="text-[0.95rem] leading-relaxed text-[var(--fg-soft)]">
-          Connect your YouTube channel, Facebook Pages, Instagram professional account or TikTok account, and publish
-          an image or a video there in one step. Tupic publishes only what you choose, when you choose it.
-        </p>
-      </div>
-      <div class="rounded-2xl border border-[var(--btn-border)] bg-[var(--btn-bg)] p-6">
-        <h3 class="font-display text-lg font-semibold text-[var(--fg)] mb-2">Go live on many platforms at once</h3>
-        <p class="text-[0.95rem] leading-relaxed text-[var(--fg-soft)]">
-          Stream with Tupic Live and send the same broadcast to your YouTube channel, your Facebook Page and other
-          destinations at the same time.
-        </p>
-      </div>
-      <div class="rounded-2xl border border-[var(--btn-border)] bg-[var(--btn-bg)] p-6">
-        <h3 class="font-display text-lg font-semibold text-[var(--fg)] mb-2">You stay in control</h3>
-        <p class="text-[0.95rem] leading-relaxed text-[var(--fg-soft)]">
-          Tupic uses a connected account only to publish or stream when you ask, and you can disconnect it at any
-          time. Read <a href="/privacy/#connected-accounts" class="underline">how Tupic handles connected accounts</a>.
-        </p>
-      </div>
-    </div>
-  </section>
+      <nav class="tiles" aria-label="Tupic services">
+        <a class="tile" style="--card: var(--service-moment)" href="/products/#moment"><!--mark:moment--><strong>Moment</strong><span>Photograph everyday life</span></a>
+        <a class="tile" style="--card: var(--service-live)" href="/products/#live"><!--mark:live--><strong>Live</strong><span>Broadcast as it happens</span></a>
+        <a class="tile" style="--card: var(--service-insights)" href="/products/#insights"><!--mark:insights--><strong>Insights</strong><span>Check and fingerprint media</span></a>
+        <a class="tile" style="--card: var(--service-chain)" href="/products/#chain"><!--mark:chain--><strong>Chain</strong><span>Record who it belongs to</span></a>
+        <a class="tile" style="--card: var(--service-games)" href="/products/#games"><!--mark:games--><strong>Games</strong><span>Turn an idea into a game</span></a>
+        <a class="tile" style="--card: var(--service-assets)" href="/products/#assets"><!--mark:assets--><strong>Assets</strong><span>Keep and share your files</span></a>
+      </nav>
+    </section>
 
-  <footer class="relative mx-auto max-w-[56rem] px-6 pb-10 flex flex-wrap gap-x-6 gap-y-2 text-[0.8rem] text-[var(--fg-muted)]">
-    <span>© 2026 Tupic</span>
-    <a href="/privacy/" class="footer-link">Privacy Policy</a>
-    <a href="/terms/" class="footer-link">Terms of Service</a>
-    <a href="mailto:support@tupic.com" class="footer-link">support@tupic.com</a>
-  </footer>
+    <section class="section" id="how-it-works">
+      <div class="section-head">
+        <h2>What happens to a moment</h2>
+        <p>Each service does one job. Use a single one, or follow a moment all the way through.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Capture</h3>
+          <p>Photograph it in <a href="/products/#moment" class="text-link">Moment</a>, or broadcast it with <a href="/products/#live" class="text-link">Live</a>.</p>
+        </li>
+        <li>
+          <h3>Own</h3>
+          <p><a href="/products/#insights" class="text-link">Insights</a> checks it and finds copies. <a href="/products/#chain" class="text-link">Chain</a> records who it belongs to.</p>
+        </li>
+        <li>
+          <h3>Create</h3>
+          <p>Label it for an image dataset in Moment, or build something playable in <a href="/products/#games" class="text-link">Games</a>.</p>
+        </li>
+        <li>
+          <h3>Share</h3>
+          <p>Keep it in <a href="/products/#assets" class="text-link">Assets</a>, and post it to the social accounts you choose.</p>
+        </li>
+      </ol>
+    </section>
 
+    <section class="section feature" style="--card: var(--service-moment)">
+      <div class="feature-copy">
+        <h2><span class="product-name"><!--mark:moment-->Tupic Moment</span>Photograph the everyday</h2>
+        <p>
+          Join a campaign, take a photo with your phone and say what it shows. Other people check the label before it
+          counts, and you earn points for what you add.
+        </p>
+        <p>Together, those photos become image datasets that show how people really live.</p>
+        <a href="https://moment.tupic.com" class="button button-quiet">Open Tupic Moment</a>
+      </div>
+      <img class="shot" src="/images/moment.webp" alt="The Tupic Moment website" width="960" height="540" loading="lazy">
+    </section>
+
+    <section class="section feature feature-flip" style="--card: var(--service-live)">
+      <div class="feature-copy">
+        <h2><span class="product-name"><!--mark:live-->Tupic Live</span>Go live while it happens</h2>
+        <p>
+          Run a show from your browser or your phone. Switch between your camera, your screen and your videos, and send
+          one broadcast to several platforms at once.
+        </p>
+        <a href="https://live.tupic.com" class="button button-quiet">Open Tupic Live</a>
+      </div>
+      <img class="shot" src="/images/live.webp" alt="The Tupic Live website" width="960" height="540" loading="lazy">
+    </section>
+
+    <section class="section feature" style="--card: var(--service-accounts)">
+      <div class="feature-copy">
+        <h2><span class="product-name"><!--mark:accounts-->Tupic Accounts</span>One account, under your control</h2>
+        <p>
+          Sign in once for every service. Connect your YouTube, Facebook, Instagram and TikTok accounts if you want to
+          post there. Tupic publishes only what you choose, when you choose it.
+        </p>
+        <p><a href="/privacy/#connected-accounts" class="text-link">How Tupic handles connected accounts</a></p>
+      </div>
+      <picture class="shot">
+        <source srcset="/images/connections-light.webp" media="(prefers-color-scheme: light)">
+        <img src="/images/connections-dark.webp" alt="The Connected accounts page in Tupic Accounts, listing TikTok, YouTube, Facebook and Instagram accounts" width="1600" height="1000" loading="lazy">
+      </picture>
+    </section>
+
+    <section class="section belief">
+      <h2>Most of life is ordinary. That is the part worth keeping.</h2>
+      <div>
+        <p>
+          Breakfast in Cairo. A walk through a bazaar in Istanbul. A child playing in a park in Riyadh. Moments like
+          these rarely get posted, so they barely show up in the record of how people live, or in the data that
+          teaches AI about the world.
+        </p>
+        <p>Tupic gives people a way to capture them, and keeps each one tied to the person who did.</p>
+        <p><a href="/about/" class="text-link">More about Tupic</a></p>
+      </div>
+    </section>
+
+    <section class="section closing">
+      <img src="/tupic-icon.png?v=2" alt="Tupic icon" width="72" height="72">
+      <h2>Catch it, own it.</h2>
+      <p>Create one Tupic account and start with any service.</p>
+      <a href="https://accounts.tupic.com" class="button">Get started</a>
+    </section>
+  </main>
+
+  <!--site:footer-->
 </body>
 </html>
