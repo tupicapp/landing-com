@@ -16,7 +16,7 @@ export const privacyPolicyHtml = `
 
 <h2>2. Who We Are</h2>
 
-<p>In this Privacy Policy, “Tupic”, “we”, “us”, or “our” means Mirrage it image solutions.</p>
+<p>In this Privacy Policy, “Tupic”, “we”, “us”, or “our” means Mirrage Image IT Solutions.</p>
 
 <p>Tupic may operate through group companies, authorized operators, service providers, business partners, developers, or affiliated entities. Where a specific Service is operated by a separate Tupic entity or regulated entity, the relevant Service Add-On or privacy notice may identify the controller or responsible entity for that Service.</p>
 
