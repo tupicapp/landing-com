@@ -2,7 +2,7 @@
 export const termsOfServiceHtml = `
 <h2>1. Introduction</h2>
 
-<p>These Terms and Conditions (the “Terms”) govern access to and use of the Tupic ecosystem, including the Tupic website, platform, applications, products, content, tools, technologies, and related services made available by Mirrage Image It Solutions.</p>
+<p>These Terms and Conditions (the “Terms”) govern access to and use of the Tupic ecosystem, including the Tupic website, platform, applications, products, content, tools, technologies, and related services made available by Mirrage Image IT Solutions.</p>
 
 <p>The Tupic ecosystem may include a number of distinct products, brands, tools, or service lines, including, without limitation, services such as Tupic Finance, Tupic Insight, Tupic Chain, Tupic Games, Tupic Moment, Tupic Pay, Tupic Live and any other related or future Tupic services (each a “Service” and together, the “Services”).</p>
 
