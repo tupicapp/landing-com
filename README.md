@@ -12,6 +12,9 @@ The Tupic website: Home, Services (`/products/`), About, Contact, Privacy Policy
 
 The site has no sign-in of its own: **My account** opens accounts.tupic.com, which asks for a sign-in when it needs one.
 
+On `tupic.com` the pages report their uncaught errors to Sentry (`src/error-reporting.js`), with nothing about the visitor.
+Any other host, local runs included, sends nothing.
+
 ## Development
 
 ```bash
