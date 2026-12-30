@@ -351,7 +351,7 @@ export const privacyPolicyHtml = `
 
 <h3>26.1 What We Access</h3>
 <ul>
-<li><strong>YouTube (Google):</strong> Tupic uses the YouTube API Services. With your permission, Tupic reads your channel’s ID and name, uploads the videos you choose to your channel, and creates and manages live broadcasts on your channel for the streams you start in Tupic Live. For Tupic Live, Tupic also reads the name and email address of the Google account you connect.</li>
+<li><strong>YouTube (Google):</strong> Tupic uses the YouTube API Services. With your permission, Tupic reads your channel’s ID, name, and handle, uploads the videos you choose to your channel, and creates and manages live broadcasts on your channel for the streams you start in Tupic Live. For Tupic Live, Tupic also reads the name and email address of the Google account you connect.</li>
 <li><strong>Facebook:</strong> Tupic reads your Facebook user ID and name and the Pages you manage (their IDs and names). It publishes the videos, photos, and posts you choose to the Page you pick, and, in Tupic Live, streams the broadcasts you start to that Page.</li>
 <li><strong>Instagram:</strong> through Facebook Login, Tupic reads the ID and username of the Instagram professional account linked to your Page, and publishes the photos and videos you choose to that account.</li>
 <li><strong>TikTok:</strong> Tupic reads your TikTok account ID and display name, and uploads and publishes the videos you choose to your account, with the settings you select.</li>
@@ -360,7 +360,7 @@ export const privacyPolicyHtml = `
 
 <h3>26.2 What We Store</h3>
 <ul>
-<li>the account, channel, Page, and Instagram account IDs and names listed above, and, for Tupic Live, the email address of a connected Google account;</li>
+<li>the account, channel, Page, and Instagram account IDs, names, and handles listed above, and, for Tupic Live, the email address of a connected Google account;</li>
 <li>the permissions you granted, and the access and refresh tokens that the platform issued. Tokens are encrypted at rest, are never shown to you or anyone else, and are never written to logs; and</li>
 <li>for each post: the content you chose, the title and description you entered, its status, and the post ID and link that the platform returns.</li>
 </ul>
